@@ -1,0 +1,15 @@
+# 忽略打包生成的文件和目录
+build/
+dist/
+*.spec
+*.exe
+
+# 忽略数据集
+data/
+
+# 忽略模型权重文件
+*.pth
+
+# 忽略 Python 和 VS Code 缓存
+__pycache__/
+.vscode/
